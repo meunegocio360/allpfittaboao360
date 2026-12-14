@@ -49,7 +49,7 @@ const hasOwn = Object.hasOwn || function (obj, prop) {
     }
     var link = document.createElement('link');
     link.rel = 'preload';
-    link.href = url + "?v=1797224214592";
+    link.href = url + "?v=1797224214593";
     link.as = 'script';
     var el = document.getElementsByTagName('script')[0];
     el.parentNode.insertBefore(link, el);
@@ -69,7 +69,7 @@ function loadTour()
     settings.set(TDV.PlayerSettings.CONTAINER, document.getElementById('viewer'));
     settings.set(TDV.PlayerSettings.WEBVR_POLYFILL_URL, 'lib/WebVRPolyfill.js?v=1797224214592');
     settings.set(TDV.PlayerSettings.HLS_URL, 'lib/Hls.js?v=1797224214592');
-    settings.set(TDV.PlayerSettings.QUERY_STRING_PARAMETERS, 'v=1797224214592');
+    settings.set(TDV.PlayerSettings.QUERY_STRING_PARAMETERS, 'v=1797224214593');
 
     tour = new TDV.Tour(settings, devicesUrl);
     tour.bind(TDV.Tour.EVENT_TOUR_INITIALIZED, onVirtualTourInit);
