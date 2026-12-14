@@ -43,6 +43,7 @@ panorama_51BC5238_BA76_4994_92C4_E9E272122EFA.label = Sauna masculina
 panorama_A31815A9_F867_4F03_8313_2FF8A9A1C86B.label = Scanner corporal
 panorama_5B6ABE71_9D45_441E_8896_FF1DF4DAFD9C.label = Vestiário feminino e Allp Make
 panorama_A147321A_B844_43DC_A1C0_DF2F11A11D21.label = Vestiário masculino
+panorama_C8724462_BDB8_5B4C_A83F_409860537E65.label = Vista aérea da Allp Fit
 panorama_6EDE6ED2_2979_4402_A59A_464BA4725474.label = Área de halteres
 
 ## Skin
@@ -66,16 +67,18 @@ IconButton_Allp_gyro.toolTip = Giroscópio
 IconButton_Allp_gyro_mobile.toolTip = Giroscópio
 IconButton_Allp_musculacao.toolTip = Musculação
 IconButton_Allp_musculacao_mobile.toolTip = Musculação
-IconButton_Allp_vr.toolTip = Realidade virtual
 IconButton_Allp_vr_mobile.toolTip = Realidade virtual
-IconButton_Allp_recepcao.toolTip = Recepção
+IconButton_Allp_vr.toolTip = Realidade virtual
 IconButton_Allp_recepcao_mobile.toolTip = Recepção
+IconButton_Allp_recepcao.toolTip = Recepção
 IconButton_Allp_som.toolTip = Som
 IconButton_Allp_som_mobile.toolTip = Som
 IconButton_Allp_tela.toolTip = Tela cheia
 IconButton_Allp_tela_mobile.toolTip = Tela cheia
-IconButton_Allp_vestiarios_mobile.toolTip = Vestiários
 IconButton_Allp_vestiarios.toolTip = Vestiários
+IconButton_Allp_vestiarios_mobile.toolTip = Vestiários
+IconButton_Allp_vista_aerea_mobile.toolTip = Vista aérea
+IconButton_Allp_vista_aerea.toolTip = Vista aérea
 IconButton_Allp_album_mobile.toolTip = Álbum de panoramas
 IconButton_Allp_album.toolTip = Álbum de panoramas
 
@@ -86,4 +89,3 @@ tour.description = Avenida Felício Barutti, 100 - Cidade Intercap, Taboão da S
 
 ### Title
 tour.name = Allp Fit Taboão da Serra - Tour Virtual 360°
-panorama_C8724462_BDB8_5B4C_A83F_409860537E65.label = Vista aérea da Allp Fit
