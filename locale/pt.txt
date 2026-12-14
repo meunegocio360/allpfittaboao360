@@ -30,7 +30,7 @@ panorama_66C4F0BC_C673_4768_98B6_0D4868DCA7A7.label = Entrada do scanner corpora
 panorama_4E369760_B834_4850_BF28_D1EE099B62D2.label = Espaço Kids
 panorama_263DA038_ACBF_422F_9C67_A8D9764FE0EE.label = Espaço de conveniência
 panorama_BB030909_00E3_4377_9583_AA56D659FF93.label = Espaço de relaxamento
-panorama_F1C32C72_64CB_465C_9053_BFCEF7F08C20.label = Fachada
+panorama_6669122D_739E_89CE_41A3_95D894218C6A.label = Fachada
 panorama_5FF12C0C_0313_4945_8DBA_6BB40A7E705A.label = Hall do scanner corporal
 panorama_9DDDC753_6177_4159_9B31_18393A915355.label = Musculação junto ao painel Allp Fit
 panorama_8BD94ACE_8FDA_4107_B002_B0B2FEAD8B9F.label = Palco da sala de bikes
@@ -43,7 +43,7 @@ panorama_51BC5238_BA76_4994_92C4_E9E272122EFA.label = Sauna masculina
 panorama_A31815A9_F867_4F03_8313_2FF8A9A1C86B.label = Scanner corporal
 panorama_5B6ABE71_9D45_441E_8896_FF1DF4DAFD9C.label = Vestiário feminino e Allp Make
 panorama_A147321A_B844_43DC_A1C0_DF2F11A11D21.label = Vestiário masculino
-panorama_C8724462_BDB8_5B4C_A83F_409860537E65.label = Vista aérea da Allp Fit
+panorama_66AE37BA_739D_96CB_41D9_0243AF5E51BB.label = Vista aérea da Allp Fit
 panorama_6EDE6ED2_2979_4402_A59A_464BA4725474.label = Área de halteres
 
 ## Skin
