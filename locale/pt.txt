@@ -1,0 +1,89 @@
+#: locale=pt
+
+## Media
+
+### Audio
+audiores_9345B011_3A78_4271_B1A6_159F2DCC02FE.url = media/audio_4B63E5DF_710C_45BE_90EB_7661FA0043D6_pt.mp3
+
+### Audio Subtitles
+
+### Title
+panorama_D49F720A_4C01_4940_BDFA_829B686C53B9.label = Acesso ao vestiário feminino
+panorama_EFE0DBB6_1AAF_4EC2_9EC6_658E0B165769.label = Acesso ao vestiário masculino
+panorama_0547CD64_4ACA_400B_B2C1_F16415D1E9E2.label = Acesso aos armários
+panorama_D6CA2305_4CCC_495B_90FF_6F3CD43DBBED.label = Acesso à musculação
+panorama_4A407994_E12A_4A3B_8376_F68854F34C10.label = Acesso às salas de treino
+panorama_F1A88447_D0AE_4A47_9F9A_D408931243E3.label = Allp Bike
+panorama_26E8783D_58F6_4250_A0FE_EE4BF628CF4C.label = Allp Motion
+panorama_EF0DDCEB_4D1C_40EF_ADD3_CD247A71C20B.label = Antecâmara da sauna feminina
+panorama_28C72DC4_17F0_44DC_B2F6_2E298B6E4B0A.label = Antecâmara da sauna masculina
+panorama_7FBF7842_9DED_40F4_9BD2_7AC45BB96FF5.label = Aparelhos de musculação
+panorama_CB00F53F_86B4_45C7_99F2_E1A25FBA6265.label = Armários
+panorama_5A6F4509_8758_43AD_8D11_FEE8D3321CC7.label = Cabines do vestiário feminino
+panorama_BCF9693F_B2D8_4677_89E2_6CE50A9DA042.label = Cabines do vestiário masculino
+panorama_8E069CD5_38DD_453D_B19F_BCA6307E5DA3.label = Cardio e esteiras
+panorama_CC407127_97B5_4B49_8285_FE8C37EE42A8.label = Circuito de aparelhos
+panorama_AAF9F461_AED4_4DCE_98CA_1B5FB1493325.label = Circulação da musculação
+panorama_61045161_8073_4799_9F76_A09B9E1EEEC2.label = Corredor dos aparelhos
+panorama_270BCC18_803D_43E8_B7D1_11D3774BC367.label = Entrada da Sala VIP
+panorama_66C4F0BC_C673_4768_98B6_0D4868DCA7A7.label = Entrada do scanner corporal
+panorama_4E369760_B834_4850_BF28_D1EE099B62D2.label = Espaço Kids
+panorama_263DA038_ACBF_422F_9C67_A8D9764FE0EE.label = Espaço de conveniência
+panorama_BB030909_00E3_4377_9583_AA56D659FF93.label = Espaço de relaxamento
+panorama_F1C32C72_64CB_465C_9053_BFCEF7F08C20.label = Fachada
+panorama_5FF12C0C_0313_4945_8DBA_6BB40A7E705A.label = Hall do scanner corporal
+panorama_9DDDC753_6177_4159_9B31_18393A915355.label = Musculação junto ao painel Allp Fit
+panorama_8BD94ACE_8FDA_4107_B002_B0B2FEAD8B9F.label = Palco da sala de bikes
+panorama_F9FE5D3B_F064_435D_BFA1_4CEB918F5CAE.label = Pesos livres e bancos
+panorama_7F479D52_7244_B283_41D6_0CF36ABF7182.label = Recepção
+panorama_74A142EF_43C1_4F84_9081_C9697E8AE58E.label = Sala VIP e atendimento
+panorama_B0A784C1_928C_4104_AD7A_A816744E48D5.label = Salão de pesos
+panorama_DFDE566D_2DB4_4FDD_90B7_9065BDF243EA.label = Sauna feminina
+panorama_51BC5238_BA76_4994_92C4_E9E272122EFA.label = Sauna masculina
+panorama_A31815A9_F867_4F03_8313_2FF8A9A1C86B.label = Scanner corporal
+panorama_5B6ABE71_9D45_441E_8896_FF1DF4DAFD9C.label = Vestiário feminino e Allp Make
+panorama_A147321A_B844_43DC_A1C0_DF2F11A11D21.label = Vestiário masculino
+panorama_6EDE6ED2_2979_4402_A59A_464BA4725474.label = Área de halteres
+
+## Skin
+
+### Tooltip
+IconButton_Allp_menu_mobile.toolTip = Ambientes
+IconButton_Allp_menu.toolTip = Ambientes
+IconButton_Allp_aulas.toolTip = Aulas
+IconButton_Allp_aulas_mobile.toolTip = Aulas
+IconButton_Allp_bikes_mobile.toolTip = Bikes
+IconButton_Allp_bikes.toolTip = Bikes
+IconButton_Allp_cardio.toolTip = Cardio
+IconButton_Allp_cardio_mobile.toolTip = Cardio
+IconButton_Allp_kids.toolTip = Espaço Kids
+IconButton_Allp_kids_mobile.toolTip = Espaço Kids
+IconButton_Allp_fachada_mobile.toolTip = Fachada
+IconButton_Allp_fachada.toolTip = Fachada
+IconButton_Allp_fechar_mobile.toolTip = Fechar álbum
+IconButton_Allp_fechar.toolTip = Fechar álbum
+IconButton_Allp_gyro.toolTip = Giroscópio
+IconButton_Allp_gyro_mobile.toolTip = Giroscópio
+IconButton_Allp_musculacao.toolTip = Musculação
+IconButton_Allp_musculacao_mobile.toolTip = Musculação
+IconButton_Allp_vr.toolTip = Realidade virtual
+IconButton_Allp_vr_mobile.toolTip = Realidade virtual
+IconButton_Allp_recepcao.toolTip = Recepção
+IconButton_Allp_recepcao_mobile.toolTip = Recepção
+IconButton_Allp_som.toolTip = Som
+IconButton_Allp_som_mobile.toolTip = Som
+IconButton_Allp_tela.toolTip = Tela cheia
+IconButton_Allp_tela_mobile.toolTip = Tela cheia
+IconButton_Allp_vestiarios_mobile.toolTip = Vestiários
+IconButton_Allp_vestiarios.toolTip = Vestiários
+IconButton_Allp_album_mobile.toolTip = Álbum de panoramas
+IconButton_Allp_album.toolTip = Álbum de panoramas
+
+## Tour
+
+### Description
+tour.description = Avenida Felício Barutti, 100 - Cidade Intercap, Taboão da Serra - SP
+
+### Title
+tour.name = Allp Fit Taboão da Serra - Tour Virtual 360°
+panorama_C8724462_BDB8_5B4C_A83F_409860537E65.label = Vista aérea da Allp Fit
